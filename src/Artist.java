@@ -12,7 +12,7 @@ public class Artist {
             if (debutYear >= 1900 && debutYear <= 2026){this.debutYear = debutYear;}
             else{this.debutYear = 0;}
         }
-    }
+
     public String getName() {return name;}
     public String getGenre() {return genre;}
     public int getDebutYear(){return debutYear;}
@@ -23,7 +23,7 @@ public class Artist {
 
 
     @Override
-    public String toString(){ if (debutYear == 0){return name + "(" + genre + ")";}
+    public String toString(){ if (debutYear == 0){return name + " (" + genre + ")";}
         return  name + " (" + genre + ", since " + debutYear + ")";
     }
 }
